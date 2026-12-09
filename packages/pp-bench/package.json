@@ -1,0 +1,25 @@
+{
+  "name": "pp-bench",
+  "version": "0.1.0",
+  "description": "Replays GA4 test sessions in Chromium against the demo app, one experiment arm at a time",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.64.0",
+    "pp-core": "workspace:*",
+    "pp-guessjs": "workspace:*",
+    "pp-predictors": "workspace:*",
+    "pp-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.3"
+  }
+}

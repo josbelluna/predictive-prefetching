@@ -1,0 +1,317 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1d2433;
+  background: #f6f7f9;
+}
+body {
+  margin: 0;
+}
+a {
+  color: #2456c7;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+header {
+  background: #1d2433;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+}
+header a {
+  color: #dfe6f5;
+  font-size: 0.9rem;
+}
+header .brand {
+  font-weight: 700;
+  color: #fff;
+  margin-right: 1rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 14rem 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+nav.sidebar a {
+  display: block;
+  padding: 0.2rem 0;
+  font-size: 0.9rem;
+}
+main {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  min-height: 60vh;
+  transition: opacity 120ms;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 0.75rem;
+}
+.card {
+  border: 1px solid #dde2ea;
+  border-radius: 6px;
+  padding: 0.75rem;
+  display: block;
+}
+.card .price {
+  color: #5d6678;
+  font-size: 0.85rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  font-size: 0.9rem;
+}
+p.filler {
+  color: #5d6678;
+  line-height: 1.6;
+}
+.pager {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+form.form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: end;
+  margin: 1rem 0;
+}
+form.form label {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+  color: #5d6678;
+}
+main button {
+  font: inherit;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid #2456c7;
+  border-radius: 6px;
+  background: #2456c7;
+  color: #fff;
+  cursor: pointer;
+}
+footer {
+  padding: 2rem 1.5rem 12rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 0.3rem 1rem;
+  max-width: 72rem;
+  margin: 0 auto;
+  font-size: 0.85rem;
+}
+#pp-panel {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  width: 21rem;
+  max-height: 80vh;
+  overflow: auto;
+  background: #fff;
+  color: #1d2433;
+  font: 13px/1.5 system-ui, sans-serif;
+  border: 1px solid #dde2ea;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+}
+#pp-panel h2 {
+  font-size: 15px;
+  margin: 0 0 0.2rem;
+}
+#pp-panel h2 .pill {
+  margin-left: 0.3rem;
+  vertical-align: 2px;
+}
+#pp-panel h2 .muted {
+  font-size: 12px;
+  font-weight: 400;
+}
+#pp-panel h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #5d6678;
+  margin: 0 0 0.3rem;
+}
+#pp-panel p {
+  margin: 0;
+}
+#pp-panel code {
+  font: 12px ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: #eef0f4;
+  border-radius: 3px;
+  padding: 0 0.25rem;
+}
+#pp-panel .muted {
+  color: #5d6678;
+}
+#pp-panel section {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #eef0f4;
+}
+#pp-panel .pill {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-right: 0.3rem;
+}
+#pp-panel .pill.on {
+  background: #d8f3e2;
+  color: #11683a;
+}
+#pp-panel .pill.off {
+  background: #eef0f4;
+  color: #5d6678;
+}
+#pp-panel ul.plans {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#pp-panel ul.plans > li {
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+#pp-panel ul.plans > li.off {
+  font-weight: 400;
+  color: #5d6678;
+}
+#pp-panel ul.prefetched {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#pp-panel ul.prefetched > li {
+  margin-bottom: 0.35rem;
+}
+#pp-panel ul.prefetched .icon {
+  display: inline-block;
+  width: 1.1rem;
+  color: #11683a;
+  font-weight: 700;
+}
+#pp-panel ul.prefetched .why {
+  margin-left: 1.1rem;
+  font-size: 12px;
+  color: #5d6678;
+}
+#pp-panel details ul.plans {
+  margin-top: 0.3rem;
+  color: #1d2433;
+}
+#pp-panel .target {
+  display: block;
+  font-weight: 400;
+  margin-left: 0.2rem;
+}
+#pp-panel .target .icon {
+  display: inline-block;
+  width: 1.1rem;
+  text-align: center;
+  font-weight: 700;
+}
+#pp-panel .target .state {
+  font-size: 12px;
+  color: #5d6678;
+}
+#pp-panel .target.done .icon,
+#pp-panel .good {
+  color: #11683a;
+  font-weight: 600;
+}
+#pp-panel .target.wait .icon {
+  color: #8a5a00;
+}
+#pp-panel .target.skip .icon,
+#pp-panel .bad {
+  color: #a33a3a;
+  font-weight: 600;
+}
+#pp-panel .other {
+  font-weight: 400;
+  font-size: 12px;
+  color: #5d6678;
+  margin: 0.1rem 0 0 1.4rem;
+}
+#pp-panel .other .tag {
+  font-size: 11px;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: #eef0f4;
+}
+#pp-panel .other.diff .tag {
+  background: #fdf0d5;
+  color: #8a5a00;
+}
+#pp-panel .switch {
+  margin: -0.2rem 0 0.4rem;
+  font-size: 12px;
+  color: #5d6678;
+}
+#pp-panel .switch button {
+  padding: 0.05rem 0.5rem;
+  margin-left: 0.25rem;
+}
+#pp-panel .switch button.active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #fff;
+}
+#pp-panel .data {
+  margin: 0 0 0.4rem;
+  font-size: 12px;
+  color: #5d6678;
+}
+#pp-panel .data.fresh {
+  color: #8a5a00;
+}
+#pp-panel .data button {
+  padding: 0.05rem 0.5rem;
+  margin-left: 0.25rem;
+}
+#pp-panel ol.events {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+}
+#pp-panel .actions {
+  margin-top: 0.5rem;
+}
+#pp-panel button {
+  font: inherit;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid #c8cfdb;
+  border-radius: 6px;
+  background: #f6f7f9;
+  cursor: pointer;
+}
+#pp-panel details {
+  margin-top: 0.5rem;
+  font-size: 12px;
+  color: #5d6678;
+}
+#pp-panel details summary {
+  cursor: pointer;
+}
+#pp-panel details button {
+  margin: 0.3rem 0;
+}

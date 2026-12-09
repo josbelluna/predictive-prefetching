@@ -1,0 +1,23 @@
+{
+  "name": "pp-guessjs",
+  "version": "0.1.0",
+  "description": "Builds the Guess.js runtime (guess-webpack's own plugin, in delegate mode) from a page-transition report",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "guess-webpack": "0.4.22",
+    "webpack": "^4.47.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.3"
+  }
+}

@@ -1,0 +1,28 @@
+[project]
+name = "pp-ml"
+version = "0.4.0"
+description = "ML predictor for the predictive prefetcher: trains a next-route model and writes a prediction table the shared compiler turns into a mapper"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "scikit-learn>=1.5",
+]
+
+[project.optional-dependencies]
+lightgbm = ["lightgbm>=4.5"]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

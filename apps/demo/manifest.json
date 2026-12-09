@@ -1,0 +1,17 @@
+{
+  "routes": [
+    "/",
+    "/cart",
+    "/checkout/payment",
+    "/checkout/review",
+    "/checkout/shipping",
+    "/docs",
+    "/docs/[section]",
+    "/docs/[section]/[page]",
+    "/news",
+    "/news/[category]",
+    "/products/[id]",
+    "/shop",
+    "/shop/[category]"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "predictive-prefetcher",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.5.2",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "dev": "pnpm --filter pp-sdk build && pnpm --filter pp-next build && concurrently -k -n sdk,next-adapter,server,demo -c blue,magenta,green,yellow \"pnpm --filter pp-sdk dev\" \"pnpm --filter pp-next dev\" \"pnpm --filter pp-server dev\" \"pnpm --filter pp-demo dev\"",
+    "start": "pnpm --filter pp-sdk build && pnpm --filter pp-next build && pnpm --filter pp-demo build && concurrently -k -n server,demo -c green,yellow \"pnpm --filter pp-server start\" \"pnpm --filter pp-demo start\"",
+    "synth": "pnpm --filter pp-sdk build && pnpm --filter pp-server mapper synth",
+    "mapper:build": "pnpm --filter pp-sdk build && pnpm --filter pp-server mapper build",
+    "pageviews:export": "pnpm --filter pp-sdk build && pnpm --filter pp-server mapper pageviews",
+    "paths:report": "pnpm --filter pp-sdk build && pnpm --filter pp-server mapper paths",
+    "bench": "pnpm --filter pp-bench bench"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5",
+    "typescript": "^6.0.3"
+  }
+}

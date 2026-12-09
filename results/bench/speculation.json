@@ -1,0 +1,363 @@
+{
+  "site": "ga4",
+  "ran_at": "2026-12-09T08:53:36.933Z",
+  "options": {
+    "funnel-share": "0.5",
+    "concurrency": "6",
+    "arms": "speculation",
+    "networks": "4g,slow-3g",
+    "skip-build": true,
+    "out": "results/bench/speculation.json",
+    "events": "data/events/ga4",
+    "site": "ga4",
+    "sessions": 300,
+    "max-pages": "12",
+    "seed": "1",
+    "dwell-scale": "1",
+    "dwell-min": "1000",
+    "dwell-cap": "10000",
+    "hover-ms": "300",
+    "exclude-exits": false,
+    "demo-port": "3100",
+    "server-port": "4400",
+    "headed": false,
+    "overwrite": false,
+    "test_sessions": 56090,
+    "train_pageviews": 795951
+  },
+  "rules": {
+    "counter": 13,
+    "graph": 285,
+    "ml": 263
+  },
+  "summaries": [
+    {
+      "arm": "speculation",
+      "network": "4g",
+      "sessions": 300,
+      "failed_sessions": 0,
+      "pageviews": 1420,
+      "navigations": 1120,
+      "exact": 0.9571,
+      "goto_steps": 0,
+      "hard_navigations": 920,
+      "hard_served_from_prefetch": 920,
+      "latency": {
+        "n": 1120,
+        "p50": 309,
+        "p75": 372,
+        "p95": 448,
+        "mean": 312
+      },
+      "recall": 0.8214,
+      "precision": 0.9359,
+      "prefetches_per_pageview": 0.692,
+      "prefetch_requests": 983,
+      "prefetch_mb": 5.6378,
+      "wasted_mb": 0.4147,
+      "wasted_mb_per_pageview": 0.0003,
+      "kb_per_useful_prefetch": 6.3,
+      "useful_recall": 0.8214,
+      "timely": 0,
+      "late": 1,
+      "refetched": 0,
+      "lead_ms": {
+        "n": 920,
+        "p50": 102,
+        "p75": 104,
+        "p95": 129,
+        "mean": 106
+      },
+      "kb_after_click": 5.5,
+      "by_trigger": {
+        "click": {
+          "navigations": 920,
+          "recall": 1,
+          "useful_recall": 1,
+          "timely": 0,
+          "late": 1,
+          "refetched": 0,
+          "lead_ms": {
+            "n": 920,
+            "p50": 102,
+            "p75": 104,
+            "p95": 129,
+            "mean": 106
+          },
+          "kb_after_click": 6.4,
+          "latency": {
+            "n": 920,
+            "p50": 294,
+            "p75": 355,
+            "p95": 409,
+            "mean": 295
+          },
+          "latency_prefetched": {
+            "n": 920,
+            "p50": 294,
+            "p75": 355,
+            "p95": 409,
+            "mean": 295
+          },
+          "latency_not_prefetched": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          }
+        },
+        "form": {
+          "navigations": 60,
+          "recall": 0,
+          "useful_recall": 0,
+          "timely": 0,
+          "late": 0,
+          "refetched": 0,
+          "lead_ms": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "kb_after_click": 1.5,
+          "latency": {
+            "n": 60,
+            "p50": 347,
+            "p75": 419,
+            "p95": 566,
+            "mean": 360
+          },
+          "latency_prefetched": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "latency_not_prefetched": {
+            "n": 60,
+            "p50": 347,
+            "p75": 419,
+            "p95": 566,
+            "mean": 360
+          }
+        },
+        "programmatic": {
+          "navigations": 140,
+          "recall": 0,
+          "useful_recall": 0,
+          "timely": 0,
+          "late": 0,
+          "refetched": 0,
+          "lead_ms": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "kb_after_click": 1.6,
+          "latency": {
+            "n": 140,
+            "p50": 398,
+            "p75": 481,
+            "p95": 579,
+            "mean": 399
+          },
+          "latency_prefetched": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "latency_not_prefetched": {
+            "n": 140,
+            "p50": 398,
+            "p75": 481,
+            "p95": 579,
+            "mean": 399
+          }
+        }
+      },
+      "telemetry": {
+        "navigations": 978,
+        "was_prefetched": 0,
+        "soft_latency": {
+          "n": 57,
+          "p50": 328,
+          "p75": 404,
+          "p95": 10725,
+          "mean": 892
+        },
+        "prefetch_events": 0
+      }
+    },
+    {
+      "arm": "speculation",
+      "network": "slow-3g",
+      "sessions": 300,
+      "failed_sessions": 2,
+      "pageviews": 1416,
+      "navigations": 1118,
+      "exact": 0.9571,
+      "goto_steps": 0,
+      "hard_navigations": 900,
+      "hard_served_from_prefetch": 896,
+      "latency": {
+        "n": 1116,
+        "p50": 2134,
+        "p75": 2143,
+        "p95": 4115,
+        "mean": 2296
+      },
+      "recall": 0.7996,
+      "precision": 0.8958,
+      "prefetches_per_pageview": 0.705,
+      "prefetch_requests": 998,
+      "prefetch_mb": 6.2376,
+      "wasted_mb": 0.6429,
+      "wasted_mb_per_pageview": 0.0005,
+      "kb_per_useful_prefetch": 7.1,
+      "useful_recall": 0.7996,
+      "timely": 0,
+      "late": 1,
+      "refetched": 0,
+      "lead_ms": {
+        "n": 894,
+        "p50": 103,
+        "p75": 104,
+        "p95": 131,
+        "mean": 106
+      },
+      "kb_after_click": 5.7,
+      "by_trigger": {
+        "click": {
+          "navigations": 918,
+          "recall": 0.9739,
+          "useful_recall": 0.9739,
+          "timely": 0,
+          "late": 1,
+          "refetched": 0,
+          "lead_ms": {
+            "n": 894,
+            "p50": 103,
+            "p75": 104,
+            "p95": 131,
+            "mean": 106
+          },
+          "kb_after_click": 6.3,
+          "latency": {
+            "n": 918,
+            "p50": 2135,
+            "p75": 2142,
+            "p95": 2151,
+            "mean": 2164
+          },
+          "latency_prefetched": {
+            "n": 894,
+            "p50": 2135,
+            "p75": 2142,
+            "p95": 2149,
+            "mean": 2133
+          },
+          "latency_not_prefetched": {
+            "n": 24,
+            "p50": 4107,
+            "p75": 4111,
+            "p95": 4119,
+            "mean": 3310
+          }
+        },
+        "form": {
+          "navigations": 60,
+          "recall": 0,
+          "useful_recall": 0,
+          "timely": 0,
+          "late": 0,
+          "refetched": 0,
+          "lead_ms": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "kb_after_click": 2.9,
+          "latency": {
+            "n": 60,
+            "p50": 2083,
+            "p75": 2086,
+            "p95": 4132,
+            "mean": 2432
+          },
+          "latency_prefetched": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "latency_not_prefetched": {
+            "n": 60,
+            "p50": 2083,
+            "p75": 2086,
+            "p95": 4132,
+            "mean": 2432
+          }
+        },
+        "programmatic": {
+          "navigations": 140,
+          "recall": 0,
+          "useful_recall": 0,
+          "timely": 0,
+          "late": 0,
+          "refetched": 0,
+          "lead_ms": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "kb_after_click": 2.6,
+          "latency": {
+            "n": 138,
+            "p50": 4092,
+            "p75": 4121,
+            "p95": 4140,
+            "mean": 3116
+          },
+          "latency_prefetched": {
+            "n": 0,
+            "p50": null,
+            "p75": null,
+            "p95": null,
+            "mean": null
+          },
+          "latency_not_prefetched": {
+            "n": 138,
+            "p50": 4092,
+            "p75": 4121,
+            "p95": 4140,
+            "mean": 3116
+          }
+        }
+      },
+      "telemetry": {
+        "navigations": 1065,
+        "was_prefetched": 0,
+        "soft_latency": {
+          "n": 97,
+          "p50": 2068,
+          "p75": 4097,
+          "p95": 14468,
+          "mean": 3503
+        },
+        "prefetch_events": 0
+      }
+    }
+  ]
+}

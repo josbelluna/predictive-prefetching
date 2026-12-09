@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>pp learnings</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        color: #1d2433;
+        background: #f6f7f9;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: #2456c7;
+        text-decoration: none;
+      }
+      header {
+        background: #1d2433;
+        color: #dfe6f5;
+        padding: 0.75rem 1.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1.5rem;
+        align-items: baseline;
+        font-size: 0.9rem;
+      }
+      header .brand {
+        font-weight: 700;
+        color: #fff;
+      }
+      header label,
+      header #flush {
+        margin-left: auto;
+      }
+      header label + #flush {
+        margin-left: 0;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 16rem 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        max-width: 80rem;
+        margin: 0 auto;
+      }
+      nav a {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font: 13px ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      nav a.active {
+        background: #dfe6f5;
+      }
+      nav a .count {
+        color: #5d6678;
+      }
+      main {
+        background: #fff;
+        border-radius: 8px;
+        padding: 1.5rem 2rem;
+        min-height: 60vh;
+      }
+      main h1 {
+        font: 600 1.3rem ui-monospace, SFMono-Regular, Menlo, monospace;
+        margin-top: 0;
+      }
+      section {
+        margin-top: 1.5rem;
+      }
+      section h2 {
+        font-size: 1rem;
+        border-bottom: 1px solid #dde2ea;
+        padding-bottom: 0.3rem;
+      }
+      h3 {
+        font-size: 0.9rem;
+        margin: 1rem 0 0.3rem;
+      }
+      table {
+        border-collapse: collapse;
+        font-size: 0.85rem;
+      }
+      td,
+      th {
+        text-align: left;
+        padding: 0.2rem 1rem 0.2rem 0;
+      }
+      th {
+        color: #5d6678;
+        font-weight: 500;
+      }
+      code,
+      td.route {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      .muted {
+        color: #5d6678;
+        font-size: 0.85rem;
+      }
+      .badge {
+        display: inline-block;
+        border-radius: 999px;
+        padding: 0 0.5rem;
+        font-size: 0.75rem;
+        background: #eef0f4;
+        color: #5d6678;
+      }
+      .badge.rule {
+        background: #d8f3e2;
+        color: #11683a;
+      }
+      .badge.covered {
+        background: #e4ecfb;
+        color: #2456c7;
+      }
+      .badge.over_cap {
+        background: #fdf0d5;
+        color: #8a5a00;
+      }
+      .badge.same_as_backoff {
+        background: #efe6fb;
+        color: #6a3cb5;
+      }
+      .bar {
+        display: inline-block;
+        height: 0.5rem;
+        background: #2456c7;
+        border-radius: 2px;
+        vertical-align: middle;
+      }
+      .ml {
+        border-left: 3px solid #8a5a00;
+        padding-left: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header id="summary"></header>
+    <div class="layout">
+      <nav id="routes"></nav>
+      <main id="detail"></main>
+    </div>
+    <script type="module" src="/pp/_debug/learnings.js"></script>
+  </body>
+</html>

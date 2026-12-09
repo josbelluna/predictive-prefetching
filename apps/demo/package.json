@@ -1,0 +1,29 @@
+{
+  "name": "pp-demo",
+  "version": "0.1.0",
+  "description": "Next.js demo site for pp-next and pp-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "manifest": "pp-next-manifest --app-dir app --output manifest.json",
+    "predev": "pnpm run manifest",
+    "dev": "next dev --port 3000",
+    "prebuild": "pnpm run manifest",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "pp-next": "workspace:*",
+    "pp-sdk": "workspace:*",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "typescript": "^6.0.3"
+  }
+}
